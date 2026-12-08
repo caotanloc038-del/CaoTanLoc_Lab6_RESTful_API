@@ -1,5 +1,6 @@
 package vn.edu.vlsc.lab6_retrofit_api_2500114939.ui
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.Toast
@@ -13,6 +14,8 @@ import vn.edu.vlsc.lab6_retrofit_api_2500114939.adapter.ProductAdapter
 import vn.edu.vlsc.lab6_retrofit_api_2500114939.databinding.ActivityMainBinding
 import vn.edu.vlsc.lab6_retrofit_api_2500114939.viewmodel.ProductViewModel
 import vn.edu.vlsc.lab6_retrofit_api_2500114939.R
+import kotlin.jvm.java
+
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
@@ -20,11 +23,9 @@ class MainActivity : AppCompatActivity() {
     private val viewModel: ProductViewModel by viewModels()
 
     private val productAdapter = ProductAdapter { product ->
-        Toast.makeText(
-            this,
-            product.title,
-            Toast.LENGTH_SHORT
-        ).show()
+        val intent = Intent(this, DetailActivity::class.java)
+        intent.putExtra("PRODUCT_ID", product.id)
+        startActivity(intent)
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {

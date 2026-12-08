@@ -38,6 +38,7 @@ Xây dựng ứng dụng Android lấy danh sách sản phẩm từ FakeStoreAPI
 ![khongcomang.png](screenshots/khongcomang.png)
 
 ![logcat.png](screenshots/logcat.png)
+![chitietsanpham.png](screenshots/chitietsanpham.png)
 ## Kết luận
 
 Qua bài thực hành, em hiểu được cách kết nối ứng dụng Android với RESTful API, chuyển đổi dữ liệu JSON sang đối tượng Kotlin và sử dụng kiến trúc MVVM kết hợp Coroutines để quản lý dữ liệu, xử lý trạng thái giao diện.
