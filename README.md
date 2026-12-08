@@ -3,7 +3,7 @@
 ## Thông tin sinh viên
 
 - Họ và tên: Cao Tấn Lộc
-- MSSV: Điền mã số sinh viên
+- MSSV: 2500114939
 - Trường: Cao đẳng Văn Lang Sài Gòn
 - Ngành: Công nghệ thông tin
 
